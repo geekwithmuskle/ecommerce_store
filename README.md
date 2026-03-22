@@ -96,3 +96,9 @@ Nest is an MIT-licensed open source project. It can grow thanks to the sponsors 
 ## License
 
 Nest is [MIT licensed](https://github.com/nestjs/nest/blob/master/LICENSE).
+
+
+## Commands
+
+- npx prisma migrate dev --name init  -> "This is used for migration"
+- npx prisma generate -> "This is used to generate the prisma client"
